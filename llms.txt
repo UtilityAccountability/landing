@@ -1,0 +1,21 @@
+# Utility Accountability
+
+> A public-interest research project aggregating residential utility bill data with weather and housing context to surface anomalies and bring transparency to public utilities. Current focus is residential electric service.
+
+Utility Accountability collects a minimal set of bill and household inputs (billing period, kWh usage, total charged, utility provider, square footage, housing type, heating type, occupants, and ZIP) and joins each billing period to local temperature and weather data. Aggregated, normalized comparisons across similar households are used to identify billing anomalies, regional patterns, and unexplained spikes.
+
+Participation is free. Addresses are never published; public outputs use ZIP-level or coarser geography. Participants can review and request removal of their submitted data at any time.
+
+Data submission and account management happen on the platform at portal.utilityaccountability.org. The landing site itself does not collect data.
+
+## Sections
+
+- [What We Collect](https://utilityaccountability.org/#what-we-collect): The specific bill, household, and weather data points gathered for each submission.
+- [Why It Matters](https://utilityaccountability.org/#why-it-matters): The case for aggregated, weather-normalized utility data as a public transparency tool.
+- [How It Works](https://utilityaccountability.org/#how-it-works): The four-step pipeline from a single submitted bill to surfaced anomalies.
+- [Participate](https://utilityaccountability.org/#participate): How households, researchers, journalists, and local advocates can contribute or collaborate.
+- [About](https://utilityaccountability.org/#about): Project scope, methodology, current focus, and roadmap.
+
+## Platform
+
+- [Portal](https://portal.utilityaccountability.org): The data-collection platform where bills are submitted and aggregate insights are reviewed.
